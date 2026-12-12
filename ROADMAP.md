@@ -1854,8 +1854,8 @@ concept, including data needs, model validation, candidate audit, and promotion 
 
 Plan: `notes/design/p75-species-poc.md`.
 
-- [ ] P75.1 Write design/workplan and data request
-- [ ] P75.2 Define milestones, acceptance criteria, and dependencies
+- [x] P75.1 Write design/workplan and data request
+- [x] P75.2 Define milestones, acceptance criteria, and dependencies
 - [x] P75.3 Update roadmap/docs and open implementation PR
 
 ## Detailed Next Steps Notes
