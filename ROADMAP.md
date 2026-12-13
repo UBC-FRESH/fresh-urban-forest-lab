@@ -71,7 +71,7 @@ This roadmap is the plan of record and the issue tracker map for FRESH Urban For
 | P72 KartaView camera-pose metadata audit | #334 | `feature/p72-pose-audit` | complete |
 | P73 Street-tree detector labeling packet | #336 | `feature/p73-label-packet` | complete |
 | P74 Street-tree labeling UI and benchmark split | #338 | `feature/p74-labeler` | complete |
-| P75 Tree species/genus PoC implementation plan | #340 | `feature/p75-species-plan` | pr-open |
+| P75 Tree species/genus PoC implementation plan | #340 | `feature/p75-species-plan` | complete |
 
 ## Lifecycle Map
 
@@ -1847,7 +1847,7 @@ Plan: `notes/design/p74-labeler.md`.
 
 Parent issue: #340
 Branch: `feature/p75-species-plan`
-Status: pr-open
+Status: complete
 
 Goal: plan a focused, independently validated conifer/deciduous and selected-genus proof of
 concept, including data needs, model validation, candidate audit, and promotion gates.

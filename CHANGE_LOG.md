@@ -1827,3 +1827,11 @@ Newest entries last. Each milestone gets a dated entry that matches the roadmap 
   candidate audit, acceptance gates, milestones, RACI, risks, and non-claims.
 - Added a one-page partner workplan and data request.
 - No model training, canonical data, demo, tag, or release change.
+
+### P75 close-out
+
+- Squash-merged PR #341 into `main` as `71f507b`.
+- Plan, partner workplan, and data request are on `main`.
+- Created the Basecamp to-do list **Species PoC data shopping list** with 14 assigned items
+  (due 2026-12-19, 2027-01-09, and 2027-01-30) and linked it in the thread.
+- No model training, canonical data, demo, tag, or release change.
