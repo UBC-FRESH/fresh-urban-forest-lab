@@ -73,6 +73,7 @@ This roadmap is the plan of record and the issue tracker map for FRESH Urban For
 | P74 Street-tree labeling UI and benchmark split | #338 | `feature/p74-labeler` | complete |
 | P75 Tree species/genus PoC implementation plan | #340 | `feature/p75-species-plan` | complete |
 | P76 Existing-data species foundation and genus benchmark | #342 | `feature/p76-species-benchmark` | pr-open |
+| P77 Existing-data LiDAR/imagery genus benchmark | #344 | `feature/p77-remote-sensing-genus` | pr-open |
 
 ## Lifecycle Map
 
@@ -1873,6 +1874,21 @@ Plan: `notes/design/p76-species-benchmark.md`.
 - [x] P76.1 Taxonomy, support, and spatial split audit
 - [x] P76.2 Inventory-attribute genus baseline and report
 - [ ] P76.3 Tests/docs/PR and approval gate
+
+## Phase 77: Existing-data LiDAR/imagery genus benchmark
+
+Parent issue: #344
+Branch: `feature/p77-remote-sensing-genus`
+Status: pr-open
+
+Goal: test whether existing CHM and orthophoto features improve selected-genus separation
+over the P76 inventory-attribute baseline.
+
+Plan: `notes/design/p77-remote-sensing-genus.md`.
+
+- [x] P77.1 Feature extraction and spatial benchmark
+- [x] P77.2 LiDAR/image/fusion comparison and report
+- [ ] P77.3 Tests/docs/PR and approval gate
 
 ## Detailed Next Steps Notes
 

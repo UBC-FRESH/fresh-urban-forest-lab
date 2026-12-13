@@ -97,6 +97,8 @@ Keep private material out of this directory.
   data request.
 - `reports/p76-species-benchmark.md` and `reports/p76-genus-benchmark.json`: existing-data
   genus support and inventory-attribute benchmark.
+- `reports/p77-remote-sensing-genus.md` and
+  `reports/p77-remote-sensing-genus-benchmark.json`: LiDAR/CHM + RGB genus benchmark.
 - `releases/v0.2.0.md`: superseded draft; never tagged.
 - `reference/data-sources.md`: public UBC, Vancouver, and Metro Vancouver sources, with
   coverage, licences, and traps.
