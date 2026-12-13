@@ -1,6 +1,6 @@
 # P76 existing-data genus benchmark
 
-Status: implementation complete; PR pending approval.
+Status: implementation complete; PR #343 open for approval.
 
 ## Data support
 

@@ -1844,4 +1844,4 @@ Newest entries last. Each milestone gets a dated entry that matches the roadmap 
   32.8%, macro-F1 0.191; Surrey-to-Vancouver transfer 2.7%.
 - Negative result: tabular inventory attributes alone do not separate these genera; the
   genus PoC needs LiDAR/imagery features and independent validation.
-- No canonical data, demo, tag, or release change.
+- No canonical data, demo, tag, or release change. P76 PR #343 is open.
