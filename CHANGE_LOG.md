@@ -1844,13 +1844,13 @@ Newest entries last. Each milestone gets a dated entry that matches the roadmap 
   32.8%, macro-F1 0.191; Surrey-to-Vancouver transfer 2.7%.
 - Negative result: tabular inventory attributes alone do not separate these genera; the
   genus PoC needs LiDAR/imagery features and independent validation.
-- No canonical data, demo, tag, or release change. P76 PR #343 is open.
+- No canonical data, demo, tag, or release change. P77 PR #345 is open. P76 PR #343 is open.
 
 ### P77 existing-data LiDAR/imagery genus benchmark start
 
 - Stacked branch `feature/p77-remote-sensing-genus` on the P76 benchmark.
 - Scope: existing CHM and RGB orthophoto features for a balanced genus sample.
-- No canonical data, demo, tag, or release change.
+- No canonical data, demo, tag, or release change. P77 PR #345 is open.
 
 ### P77 existing-data LiDAR/imagery genus benchmark
 
@@ -1861,4 +1861,4 @@ Newest entries last. Each milestone gets a dated entry that matches the roadmap 
 - City transfer remained weak (14.1–21.4%); no model produced confidence above 0.60 in the
   spatial benchmark.
 - Negative/limited result: no candidate-species promotion or species-level claim.
-- No canonical data, demo, tag, or release change.
+- No canonical data, demo, tag, or release change. P77 PR #345 is open.

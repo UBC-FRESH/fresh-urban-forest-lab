@@ -1,6 +1,6 @@
 # P77 existing-data LiDAR/imagery genus benchmark
 
-Status: implementation complete; PR pending approval.
+Status: implementation complete; PR #345 open for approval.
 
 ## Data and features
 
