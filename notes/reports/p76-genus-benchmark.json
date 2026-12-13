@@ -1,0 +1,416 @@
+{
+  "schema_version": "fresh-urban-forest.species-genus-benchmark.v1",
+  "phase": "P76",
+  "cities": [
+    "vancouver_2022",
+    "surrey_2025"
+  ],
+  "record_count": 149658,
+  "classes": [
+    "Acer",
+    "Prunus",
+    "Fraxinus",
+    "Quercus",
+    "Thuja",
+    "Pseudotsuga",
+    "Alnus"
+  ],
+  "class_counts": {
+    "Acer": 64095,
+    "Prunus": 34978,
+    "Fraxinus": 17338,
+    "Quercus": 16101,
+    "Thuja": 10448,
+    "Pseudotsuga": 5264,
+    "Alnus": 1434
+  },
+  "excluded_classes": {},
+  "spatial_block_m": 500,
+  "spatial_blocks": 1279,
+  "split_counts": {
+    "train": {
+      "Thuja": 7605,
+      "Acer": 43262,
+      "Alnus": 1061,
+      "Pseudotsuga": 3908,
+      "Prunus": 24040,
+      "Fraxinus": 11846,
+      "Quercus": 10756
+    },
+    "validation": {
+      "Thuja": 1603,
+      "Acer": 10945,
+      "Alnus": 191,
+      "Prunus": 5560,
+      "Fraxinus": 2822,
+      "Quercus": 2541,
+      "Pseudotsuga": 664
+    },
+    "test": {
+      "Prunus": 5378,
+      "Acer": 9888,
+      "Fraxinus": 2670,
+      "Quercus": 2804,
+      "Pseudotsuga": 692,
+      "Thuja": 1240,
+      "Alnus": 182
+    }
+  },
+  "features": [
+    "height_m",
+    "log_height",
+    "crown_width_m",
+    "dbh_cm",
+    "crown_ratio"
+  ],
+  "feature_caveat": "Inventory attributes only; this is not an independent candidate model.",
+  "evaluation": {
+    "validation": {
+      "accuracy": 0.2523,
+      "balanced_accuracy": 0.3789,
+      "macro_f1": 0.2247,
+      "confusion_matrix": [
+        [
+          0,
+          2052,
+          5211,
+          0,
+          0,
+          0,
+          3682
+        ],
+        [
+          0,
+          3420,
+          1534,
+          0,
+          0,
+          0,
+          606
+        ],
+        [
+          0,
+          689,
+          1384,
+          0,
+          0,
+          0,
+          749
+        ],
+        [
+          0,
+          306,
+          1182,
+          0,
+          0,
+          0,
+          1053
+        ],
+        [
+          0,
+          1,
+          163,
+          0,
+          1179,
+          0,
+          260
+        ],
+        [
+          0,
+          0,
+          51,
+          0,
+          422,
+          0,
+          191
+        ],
+        [
+          0,
+          14,
+          22,
+          0,
+          0,
+          0,
+          155
+        ]
+      ],
+      "classes": [
+        "Acer",
+        "Prunus",
+        "Fraxinus",
+        "Quercus",
+        "Thuja",
+        "Pseudotsuga",
+        "Alnus"
+      ],
+      "support": [
+        10945,
+        5560,
+        2822,
+        2541,
+        1603,
+        664,
+        191
+      ],
+      "precision": [
+        0.0,
+        0.5276,
+        0.145,
+        0.0,
+        0.7364,
+        0.0,
+        0.0231
+      ],
+      "recall": [
+        0.0,
+        0.6151,
+        0.4904,
+        0.0,
+        0.7355,
+        0.0,
+        0.8115
+      ],
+      "f1": [
+        0.0,
+        0.568,
+        0.2238,
+        0.0,
+        0.736,
+        0.0,
+        0.045
+      ]
+    },
+    "test": {
+      "accuracy": 0.2262,
+      "balanced_accuracy": 0.3282,
+      "macro_f1": 0.1905,
+      "confusion_matrix": [
+        [
+          0,
+          1880,
+          4722,
+          0,
+          0,
+          0,
+          3286
+        ],
+        [
+          0,
+          3218,
+          1445,
+          0,
+          0,
+          0,
+          715
+        ],
+        [
+          0,
+          705,
+          1239,
+          0,
+          0,
+          0,
+          726
+        ],
+        [
+          0,
+          385,
+          1286,
+          0,
+          0,
+          0,
+          1133
+        ],
+        [
+          0,
+          0,
+          214,
+          0,
+          571,
+          0,
+          455
+        ],
+        [
+          0,
+          0,
+          96,
+          0,
+          364,
+          0,
+          232
+        ],
+        [
+          0,
+          32,
+          9,
+          0,
+          0,
+          0,
+          141
+        ]
+      ],
+      "classes": [
+        "Acer",
+        "Prunus",
+        "Fraxinus",
+        "Quercus",
+        "Thuja",
+        "Pseudotsuga",
+        "Alnus"
+      ],
+      "support": [
+        9888,
+        5378,
+        2670,
+        2804,
+        1240,
+        692,
+        182
+      ],
+      "precision": [
+        0.0,
+        0.5174,
+        0.1375,
+        0.0,
+        0.6107,
+        0.0,
+        0.0211
+      ],
+      "recall": [
+        0.0,
+        0.5984,
+        0.464,
+        0.0,
+        0.4605,
+        0.0,
+        0.7747
+      ],
+      "f1": [
+        0.0,
+        0.5549,
+        0.2121,
+        0.0,
+        0.5251,
+        0.0,
+        0.041
+      ]
+    }
+  },
+  "city_transfer": {
+    "train_city": "surrey_2025",
+    "test_city": "vancouver_2022",
+    "accuracy": 0.0271,
+    "balanced_accuracy": 0.15,
+    "macro_f1": 0.0261,
+    "confusion_matrix": [
+      [
+        610,
+        1562,
+        9275,
+        1293,
+        4,
+        24,
+        29205
+      ],
+      [
+        453,
+        782,
+        4618,
+        382,
+        2,
+        9,
+        23595
+      ],
+      [
+        39,
+        138,
+        550,
+        77,
+        0,
+        2,
+        7154
+      ],
+      [
+        54,
+        162,
+        2048,
+        141,
+        1,
+        3,
+        6544
+      ],
+      [
+        0,
+        57,
+        398,
+        102,
+        0,
+        15,
+        5631
+      ],
+      [
+        0,
+        31,
+        566,
+        110,
+        0,
+        33,
+        1966
+      ],
+      [
+        0,
+        1,
+        50,
+        1,
+        0,
+        0,
+        542
+      ]
+    ],
+    "classes": [
+      "Acer",
+      "Prunus",
+      "Fraxinus",
+      "Quercus",
+      "Thuja",
+      "Pseudotsuga",
+      "Alnus"
+    ],
+    "support": [
+      41973,
+      29841,
+      7960,
+      8953,
+      6203,
+      2706,
+      594
+    ],
+    "precision": [
+      0.5277,
+      0.2861,
+      0.0314,
+      0.067,
+      0.0,
+      0.3837,
+      0.0073
+    ],
+    "recall": [
+      0.0145,
+      0.0262,
+      0.0691,
+      0.0157,
+      0.0,
+      0.0122,
+      0.9125
+    ],
+    "f1": [
+      0.0283,
+      0.048,
+      0.0432,
+      0.0255,
+      0.0,
+      0.0236,
+      0.0144
+    ]
+  }
+}

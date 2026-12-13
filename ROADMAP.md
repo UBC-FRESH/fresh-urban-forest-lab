@@ -72,6 +72,7 @@ This roadmap is the plan of record and the issue tracker map for FRESH Urban For
 | P73 Street-tree detector labeling packet | #336 | `feature/p73-label-packet` | complete |
 | P74 Street-tree labeling UI and benchmark split | #338 | `feature/p74-labeler` | complete |
 | P75 Tree species/genus PoC implementation plan | #340 | `feature/p75-species-plan` | complete |
+| P76 Existing-data species foundation and genus benchmark | #342 | `feature/p76-species-benchmark` | pr-open |
 
 ## Lifecycle Map
 
@@ -1857,6 +1858,21 @@ Plan: `notes/design/p75-species-poc.md`.
 - [x] P75.1 Write design/workplan and data request
 - [x] P75.2 Define milestones, acceptance criteria, and dependencies
 - [x] P75.3 Update roadmap/docs and open implementation PR
+
+## Phase 76: Existing-data species foundation and genus benchmark
+
+Parent issue: #342
+Branch: `feature/p76-species-benchmark`
+Status: pr-open
+
+Goal: use existing Vancouver/Surrey inventories to establish taxonomy support, spatial splits,
+and an inventory-attribute genus baseline.
+
+Plan: `notes/design/p76-species-benchmark.md`.
+
+- [x] P76.1 Taxonomy, support, and spatial split audit
+- [x] P76.2 Inventory-attribute genus baseline and report
+- [ ] P76.3 Tests/docs/PR and approval gate
 
 ## Detailed Next Steps Notes
 
