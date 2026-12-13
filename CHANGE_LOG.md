@@ -1835,3 +1835,13 @@ Newest entries last. Each milestone gets a dated entry that matches the roadmap 
 - Created the Basecamp to-do list **Species PoC data shopping list** with 14 assigned items
   (due 2026-12-19, 2027-01-09, and 2027-01-30) and linked it in the thread.
 - No model training, canonical data, demo, tag, or release change.
+
+### P76 existing-data genus benchmark
+
+- Built a 149,658-record Vancouver/Surrey genus benchmark across seven target genera and
+  1,279 500 m spatial blocks.
+- Inventory-attribute multinomial baseline was weak: test accuracy 22.6%, balanced accuracy
+  32.8%, macro-F1 0.191; Surrey-to-Vancouver transfer 2.7%.
+- Negative result: tabular inventory attributes alone do not separate these genera; the
+  genus PoC needs LiDAR/imagery features and independent validation.
+- No canonical data, demo, tag, or release change. P76 PR #343 is open.
