@@ -1,0 +1,519 @@
+{
+  "schema_version": "fresh-urban-forest.segmentation-sensitivity.v1",
+  "phase": "P78",
+  "dataset": "/srv/shared-data/gep/ws4/fresh-urban-forest-lab/data/processed/vancouver_2022",
+  "candidate_count": 335471,
+  "polygon_count": 333752,
+  "point_support_rows": 336346,
+  "variant_comparison": [
+    {
+      "variant": "baseline",
+      "detected_crowns": 528812,
+      "sample_size": 1000,
+      "hit_count": 766,
+      "recall": 0.766,
+      "wilson_low": 0.7388,
+      "wilson_high": 0.7912,
+      "median_match_distance_m": 2.05,
+      "p95_match_distance_m": 4.5
+    },
+    {
+      "variant": "variable-1",
+      "detected_crowns": 413981,
+      "sample_size": 1000,
+      "hit_count": 638,
+      "recall": 0.638,
+      "wilson_low": 0.6077,
+      "wilson_high": 0.6672,
+      "median_match_distance_m": 2.06,
+      "p95_match_distance_m": 4.54
+    },
+    {
+      "variant": "variable-2",
+      "detected_crowns": 696362,
+      "sample_size": 1000,
+      "hit_count": 713,
+      "recall": 0.713,
+      "wilson_low": 0.6842,
+      "wilson_high": 0.7402,
+      "median_match_distance_m": 2.11,
+      "p95_match_distance_m": 4.59
+    },
+    {
+      "variant": "peak-location",
+      "detected_crowns": 527824,
+      "sample_size": 1000,
+      "hit_count": 713,
+      "recall": 0.713,
+      "wilson_low": 0.6842,
+      "wilson_high": 0.7402,
+      "median_match_distance_m": 2.03,
+      "p95_match_distance_m": 4.34
+    }
+  ],
+  "attribute_schema": {
+    "height": {
+      "field": "height_m",
+      "unit": "m",
+      "method": "ALS 2 m block-max CHM segment peak",
+      "evidence_tier": "lidar_screening",
+      "range": [
+        0.8,
+        1.2
+      ]
+    },
+    "crown_radius": {
+      "field": "crown_radius_m",
+      "unit": "m",
+      "method": "watershed segment equivalent radius",
+      "evidence_tier": "lidar_screening",
+      "range": [
+        0.75,
+        1.25
+      ]
+    },
+    "dbh": {
+      "field": "dbh_cm",
+      "unit": "cm",
+      "method": "height-to-DBH allometry with unknown species",
+      "evidence_tier": "allometric_screening",
+      "range": [
+        0.65,
+        1.35
+      ]
+    },
+    "crown_volume": {
+      "field": "crown_volume_m3",
+      "unit": "m3",
+      "method": "ellipsoid crown volume from CHM height and segment width",
+      "evidence_tier": "allometric_screening",
+      "range": [
+        0.5,
+        1.5
+      ]
+    },
+    "carbon": {
+      "field": "carbon_kg",
+      "unit": "kg",
+      "method": "Jenkins et al. above-ground biomass, species unknown",
+      "evidence_tier": "allometric_screening",
+      "range": [
+        0.5,
+        1.5
+      ]
+    },
+    "range_kind": "screening envelope, not a calibrated confidence interval"
+  },
+  "attribute_totals": {
+    "height_m": 3920523.37,
+    "height_low_m": 3136419.08,
+    "height_high_m": 4704627.66,
+    "crown_area_m2": 28284548.0,
+    "crown_radius_m": 1505421.59,
+    "dbh_cm": 6486824.29,
+    "crown_volume_m3": 132038759.6,
+    "crown_volume_low_m3": 66019548.5,
+    "crown_volume_high_m3": 198058343.1,
+    "carbon_kg": 103295300.41,
+    "carbon_low_kg": 51647184.6,
+    "carbon_high_kg": 154943842.5
+  },
+  "city_metrics": {
+    "schema_version": "fresh-urban-forest.off-inventory.city-metrics.v1",
+    "confidence_floor": 0.6,
+    "all": {
+      "candidate_count": 335471,
+      "high_confidence_count": 129312,
+      "crown_area_m2": 28284548.0,
+      "crown_volume_m3": 132038759.6,
+      "crown_volume_low_m3": 66019548.5,
+      "crown_volume_high_m3": 198058343.1,
+      "carbon_kg": 103295300.4,
+      "carbon_low_kg": 51647184.6,
+      "carbon_high_kg": 154943842.5
+    },
+    "likely_private": {
+      "candidate_count": 163158,
+      "high_confidence_count": 60698,
+      "crown_area_m2": 13705044.0,
+      "crown_volume_m3": 57469944.4,
+      "crown_volume_low_m3": 28735050.3,
+      "crown_volume_high_m3": 86205023.5,
+      "carbon_kg": 42388899.7,
+      "carbon_low_kg": 21194147.3,
+      "carbon_high_kg": 63583915.3
+    },
+    "land_classes": {
+      "likely private parcel": {
+        "candidate_count": 163158,
+        "high_confidence_count": 60698,
+        "crown_area_m2": 13705044.0,
+        "crown_volume_m3": 57469944.4,
+        "crown_volume_low_m3": 28735050.3,
+        "crown_volume_high_m3": 86205023.5,
+        "carbon_kg": 42388899.7,
+        "carbon_low_kg": 21194147.3,
+        "carbon_high_kg": 63583915.3
+      },
+      "other parcel": {
+        "candidate_count": 38042,
+        "high_confidence_count": 19653,
+        "crown_area_m2": 3323788.0,
+        "crown_volume_m3": 16165683.6,
+        "crown_volume_low_m3": 8082868.8,
+        "crown_volume_high_m3": 24248549.5,
+        "carbon_kg": 10270603.0,
+        "carbon_low_kg": 5135271.6,
+        "carbon_high_kg": 15405986.6
+      },
+      "public park": {
+        "candidate_count": 15989,
+        "high_confidence_count": 10599,
+        "crown_area_m2": 1885068.0,
+        "crown_volume_m3": 14129535.1,
+        "crown_volume_low_m3": 7064771.9,
+        "crown_volume_high_m3": 21194297.1,
+        "carbon_kg": 21208538.9,
+        "carbon_low_kg": 10604264.0,
+        "carbon_high_kg": 31812809.5
+      },
+      "street/lane": {
+        "candidate_count": 83963,
+        "high_confidence_count": 25617,
+        "crown_area_m2": 6383104.0,
+        "crown_volume_m3": 28226630.7,
+        "crown_volume_low_m3": 14113359.0,
+        "crown_volume_high_m3": 42340009.5,
+        "carbon_kg": 14339665.0,
+        "carbon_low_kg": 7169725.4,
+        "carbon_high_kg": 21509692.8
+      },
+      "unknown": {
+        "candidate_count": 34319,
+        "high_confidence_count": 12745,
+        "crown_area_m2": 2987544.0,
+        "crown_volume_m3": 16046965.8,
+        "crown_volume_low_m3": 8023498.5,
+        "crown_volume_high_m3": 24070463.5,
+        "carbon_kg": 15087593.8,
+        "carbon_low_kg": 7543776.3,
+        "carbon_high_kg": 22631438.3
+      }
+    },
+    "methods": {
+      "count": "unmatched detected crowns after building/water centre exclusion",
+      "crown_area": "sum of segment crown areas; crowns overlap, not unique canopy area",
+      "volume": "ellipsoid crown volume; 50% screening envelope",
+      "carbon": "Jenkins et al. above-ground biomass with unknown species; 50% screening envelope",
+      "land_proxy": "parcel, park, zoning, and OSM road proxy; not ownership"
+    },
+    "caveats": [
+      "Candidates are not the public tree inventory.",
+      "Likely-private is a land proxy, not ownership or access.",
+      "Crown area is summed per candidate and can overlap.",
+      "Volume and carbon are screening models with unknown species.",
+      "Candidate count uncertainty is reported in the P32 validation report."
+    ]
+  },
+  "polygon_area_comparison": {
+    "matched_polygon_count": 333752,
+    "missing_polygons": 1719,
+    "polygon_area_total_m2": 30012582.741,
+    "candidate_area_total_m2": 28142004.0,
+    "area_difference_total_m2": 1870578.741,
+    "unsupported_geometry_count": 0,
+    "polygon_area_m2": {
+      "min": 3.97,
+      "p10": 7.942,
+      "median": 51.627,
+      "p90": 190.62,
+      "p95": 262.103,
+      "max": 940360.218,
+      "mean": 89.925
+    },
+    "candidate_area_m2": {
+      "min": 4.0,
+      "p10": 8.0,
+      "median": 52.0,
+      "p90": 188.0,
+      "p95": 260.0,
+      "max": 1964.0,
+      "mean": 84.32
+    },
+    "polygon_to_candidate_area_ratio": {
+      "min": 0.006,
+      "p10": 0.993,
+      "median": 0.993,
+      "p90": 0.993,
+      "p95": 1.016,
+      "max": 11194.765,
+      "mean": 1.106
+    },
+    "ratio_above_1_5": 446,
+    "ratio_below_0_67": 1606,
+    "largest_polygon_outliers": [
+      {
+        "candidate_id": "off-084566",
+        "polygon_area_m2": 940360.218,
+        "candidate_area_m2": 84.0,
+        "ratio": 11194.765,
+        "confidence": 0.623,
+        "land_class": "other parcel"
+      },
+      {
+        "candidate_id": "off-107608",
+        "polygon_area_m2": 882729.44,
+        "candidate_area_m2": 80.0,
+        "ratio": 11034.118,
+        "confidence": 0.4,
+        "land_class": "likely private parcel"
+      },
+      {
+        "candidate_id": "off-100188",
+        "polygon_area_m2": 5694.779,
+        "candidate_area_m2": 4.0,
+        "ratio": 1423.695,
+        "confidence": 0.419,
+        "land_class": "likely private parcel"
+      },
+      {
+        "candidate_id": "off-309353",
+        "polygon_area_m2": 11147.496,
+        "candidate_area_m2": 24.0,
+        "ratio": 464.479,
+        "confidence": 0.492,
+        "land_class": "street/lane"
+      },
+      {
+        "candidate_id": "off-073238",
+        "polygon_area_m2": 3470.891,
+        "candidate_area_m2": 12.0,
+        "ratio": 289.241,
+        "confidence": 0.451,
+        "land_class": "likely private parcel"
+      },
+      {
+        "candidate_id": "off-303057",
+        "polygon_area_m2": 15400.747,
+        "candidate_area_m2": 64.0,
+        "ratio": 240.637,
+        "confidence": 0.616,
+        "land_class": "other parcel"
+      },
+      {
+        "candidate_id": "off-191705",
+        "polygon_area_m2": 3796.53,
+        "candidate_area_m2": 20.0,
+        "ratio": 189.827,
+        "confidence": 0.486,
+        "land_class": "street/lane"
+      },
+      {
+        "candidate_id": "off-162853",
+        "polygon_area_m2": 12620.746,
+        "candidate_area_m2": 72.0,
+        "ratio": 175.288,
+        "confidence": 0.543,
+        "land_class": "likely private parcel"
+      },
+      {
+        "candidate_id": "off-108120",
+        "polygon_area_m2": 687.033,
+        "candidate_area_m2": 4.0,
+        "ratio": 171.758,
+        "confidence": 0.295,
+        "land_class": "likely private parcel"
+      },
+      {
+        "candidate_id": "off-203020",
+        "polygon_area_m2": 10980.591,
+        "candidate_area_m2": 64.0,
+        "ratio": 171.572,
+        "confidence": 0.351,
+        "land_class": "street/lane"
+      }
+    ],
+    "note": "Polygon area is approximated with local metre conversion from WGS84."
+  },
+  "confidence_counts": {
+    "0.5": 209578,
+    "0.6": 129312,
+    "0.7": 76134
+  },
+  "support_counts": {
+    "500": 287925,
+    "1000": 237109,
+    "2000": 173182
+  },
+  "support_class_counts": {
+    "high": 237109,
+    "low": 47450,
+    "medium": 50816,
+    "none": 96
+  },
+  "land_class_counts": {
+    "likely private parcel": 163158,
+    "unknown": 34319,
+    "street/lane": 83963,
+    "public park": 15989,
+    "other parcel": 38042
+  },
+  "human_audit": {
+    "schema_version": "fresh-urban-forest.off-inventory.human-scores.v1",
+    "reviewer": "GEP",
+    "drawn_sample": 300,
+    "scored_sample": 299,
+    "filtered_out": 1,
+    "labels": {
+      "T": 248,
+      "N": 44,
+      "U": 7
+    },
+    "strict": {
+      "precision": 0.7818,
+      "interval": [
+        0.7112,
+        0.8471
+      ]
+    },
+    "conservative": {
+      "precision": 0.7589,
+      "interval": [
+        0.6883,
+        0.8258
+      ]
+    },
+    "total_candidates": 335471,
+    "estimated_true_candidates": 262271,
+    "estimated_true_candidates_range": [
+      238587,
+      284177
+    ],
+    "conservative_candidate_estimate": 254589,
+    "conservative_candidate_range": [
+      230905,
+      277032
+    ],
+    "by_confidence_band": {
+      "low": {
+        "n": 100,
+        "labels": {
+          "T": 66,
+          "N": 29,
+          "U": 5
+        },
+        "strict_precision": 0.5915,
+        "conservative_precision": 0.55
+      },
+      "medium": {
+        "n": 99,
+        "labels": {
+          "T": 86,
+          "N": 13
+        },
+        "strict_precision": 0.8336,
+        "conservative_precision": 0.8336
+      },
+      "high": {
+        "n": 100,
+        "labels": {
+          "T": 96,
+          "U": 2,
+          "N": 2
+        },
+        "strict_precision": 0.9864,
+        "conservative_precision": 0.9731
+      }
+    },
+    "ai_human_agreement": {
+      "agree": 213,
+      "total": 299,
+      "fraction": 0.7124,
+      "confusion": {
+        "T": {
+          "T": 191,
+          "N": 17,
+          "U": 4
+        },
+        "N": {
+          "T": 43,
+          "N": 22,
+          "U": 3
+        },
+        "U": {
+          "N": 5,
+          "T": 14
+        }
+      }
+    },
+    "flags": {
+      "mask_underreach": 88,
+      "merged_crowns": 78,
+      "mask_overreach": 79,
+      "tiny_ornamental": 10,
+      "hedge_shrub": 30,
+      "road_sidewalk_lawn": 28,
+      "shadow": 12,
+      "roof_building": 17,
+      "car_parking": 8,
+      "mixed_hedge_tree": 4,
+      "construction_track": 2,
+      "blurred_image": 2
+    },
+    "caveat": "single blind human reviewer; UBC independent test is separate"
+  },
+  "filtered_audit": {
+    "sample_size": 299,
+    "true_count": 212,
+    "non_tree_count": 68,
+    "uncertain_count": 19,
+    "strict_precision": 0.7383,
+    "strict_interval": [
+      0.6694,
+      0.8041
+    ],
+    "conservative_precision": 0.6698,
+    "conservative_interval": [
+      0.5982,
+      0.7404
+    ],
+    "total_candidates": 335471,
+    "estimated_true_candidates": 247678,
+    "estimated_true_candidates_range": [
+      224564,
+      269752
+    ],
+    "by_confidence_band": {
+      "low": {
+        "sample": 100,
+        "strict_precision": 0.4618
+      },
+      "medium": {
+        "sample": 99,
+        "strict_precision": 0.9204
+      },
+      "high": {
+        "sample": 100,
+        "strict_precision": 0.8414
+      }
+    },
+    "caveat": "single visual pre-audit; independent human labels still required"
+  },
+  "valuation_status": {
+    "monetary_engine": false,
+    "inputs": [
+      "height",
+      "crown_area",
+      "crown_volume",
+      "carbon",
+      "shade proxies"
+    ],
+    "note": "These are screening inputs, not a tree appraisal."
+  },
+  "caveats": [
+    "Crown polygons are watershed segments, not field-measured boundaries.",
+    "Attribute ranges are fixed screening envelopes, not calibrated confidence intervals.",
+    "Crown area is summed and can overlap; it is not unique canopy area.",
+    "No monetary valuation, ownership, survival, or field-validation claim."
+  ]
+}

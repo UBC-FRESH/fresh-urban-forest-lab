@@ -99,6 +99,9 @@ Keep private material out of this directory.
   genus support and inventory-attribute benchmark.
 - `reports/p77-remote-sensing-genus.md` and
   `reports/p77-remote-sensing-genus-benchmark.json`: LiDAR/CHM + RGB genus benchmark.
+- `reports/p78-segmentation-sensitivity.md` and
+  `reports/p78-segmentation-sensitivity.json`: segmentation variants, polygon-area QA, and
+  valuation-input sensitivity.
 - `releases/v0.2.0.md`: superseded draft; never tagged.
 - `reference/data-sources.md`: public UBC, Vancouver, and Metro Vancouver sources, with
   coverage, licences, and traps.

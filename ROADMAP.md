@@ -74,6 +74,7 @@ This roadmap is the plan of record and the issue tracker map for FRESH Urban For
 | P75 Tree species/genus PoC implementation plan | #340 | `feature/p75-species-plan` | complete |
 | P76 Existing-data species foundation and genus benchmark | #342 | `feature/p76-species-benchmark` | complete |
 | P77 Existing-data LiDAR/imagery genus benchmark | #344 | `feature/p77-remote-sensing-genus` | complete |
+| P78 Segmentation sensitivity and valuation-input audit | #346 | `feature/p78-segmentation-sensitivity` | pr-open |
 
 ## Lifecycle Map
 
@@ -1889,6 +1890,21 @@ Plan: `notes/design/p77-remote-sensing-genus.md`.
 - [x] P77.1 Feature extraction and spatial benchmark
 - [x] P77.2 LiDAR/image/fusion comparison and report
 - [x] P77.3 Tests/docs/PR and approval gate
+
+## Phase 78: Segmentation sensitivity and valuation-input audit
+
+Parent issue: #346
+Branch: `feature/p78-segmentation-sensitivity`
+Status: pr-open
+
+Goal: quantify how existing segmentation choices affect height, crown area, volume, carbon,
+and valuation inputs.
+
+Plan: `notes/design/p78-segmentation-sensitivity.md`.
+
+- [x] P78.1 Variant and candidate-product audit
+- [x] P78.2 Polygon/area and attribute sensitivity report
+- [ ] P78.3 Docs/tests/PR and approval gate
 
 ## Detailed Next Steps Notes
 

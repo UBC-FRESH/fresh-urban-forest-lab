@@ -161,6 +161,7 @@ omit = [
     "scripts/street_tree_benchmark_split.py",
     "scripts/build_species_benchmark.py",
     "scripts/build_remote_sensing_genus_benchmark.py",
+    "scripts/build_segmentation_sensitivity.py",
 ]
 
 [tool.coverage.report]

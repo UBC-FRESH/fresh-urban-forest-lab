@@ -1869,3 +1869,10 @@ Newest entries last. Each milestone gets a dated entry that matches the roadmap 
 - Genus work is closed as a negative/limited result for the current data and features.
 - No candidate-species promotion, canonical data, demo, tag, or release change.
 - Next unblocked work: segmentation sensitivity and valuation-input audit.
+
+### P78 segmentation sensitivity and valuation-input audit start
+
+- Compared existing watershed variants, candidate counts, confidence/support filters, and
+  human-audit evidence.
+- Compared polygon footprints with candidate equivalent areas and recomputed attribute totals.
+- No new segmentation model, monetary valuation, canonical data, demo, tag, or release change.
