@@ -1876,3 +1876,12 @@ Newest entries last. Each milestone gets a dated entry that matches the roadmap 
   human-audit evidence.
 - Compared polygon footprints with candidate equivalent areas and recomputed attribute totals.
 - No new segmentation model, monetary valuation, canonical data, demo, tag, or release change. P78 PR #347 is open.
+
+### P78 close-out
+
+- Squash-merged PR #347 into `main` as `8b961b2`.
+- Polygon-area overreach is documented; polygon geometry is not approved for area totals or
+  valuation inputs without QA.
+- Candidate equivalent-radius area remains the safer current input.
+- No monetary valuation engine, canonical data, demo, tag, or release change.
+- Dashboard: **GREEN**.

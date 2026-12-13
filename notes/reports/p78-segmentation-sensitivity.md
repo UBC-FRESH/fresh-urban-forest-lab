@@ -1,6 +1,6 @@
 # P78 segmentation sensitivity and valuation-input audit
 
-Status: implementation complete; PR #347 open for approval.
+Status: complete. Squash-merged in PR #347 as `8b961b2`.
 
 ## Segmentation variants
 
