@@ -1,6 +1,6 @@
 # P77 existing-data LiDAR/imagery genus benchmark
 
-Status: implementation complete; PR #345 open for approval.
+Status: complete. Squash-merged in PR #345 as `b2f48ec`.
 
 ## Data and features
 

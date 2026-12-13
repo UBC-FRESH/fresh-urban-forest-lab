@@ -1862,3 +1862,10 @@ Newest entries last. Each milestone gets a dated entry that matches the roadmap 
   spatial benchmark.
 - Negative/limited result: no candidate-species promotion or species-level claim.
 - No canonical data, demo, tag, or release change. P77 PR #345 is open.
+
+### P76/P77 close-out
+
+- Merged P76 benchmark PR #343 as `21bd8d1` and P77 benchmark PR #345 as `b2f48ec`.
+- Genus work is closed as a negative/limited result for the current data and features.
+- No candidate-species promotion, canonical data, demo, tag, or release change.
+- Next unblocked work: segmentation sensitivity and valuation-input audit.

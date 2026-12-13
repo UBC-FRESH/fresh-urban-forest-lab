@@ -2,7 +2,7 @@
 
 Parent issue: #344
 Branch: `feature/p77-remote-sensing-genus`
-Status: pr-open
+Status: complete
 
 ## Goal
 

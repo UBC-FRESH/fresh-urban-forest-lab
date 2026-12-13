@@ -1,6 +1,6 @@
 # P76 existing-data genus benchmark
 
-Status: implementation complete; PR #343 open for approval.
+Status: complete. Squash-merged in PR #343 as `21bd8d1`.
 
 ## Data support
 
