@@ -1875,4 +1875,4 @@ Newest entries last. Each milestone gets a dated entry that matches the roadmap 
 - Compared existing watershed variants, candidate counts, confidence/support filters, and
   human-audit evidence.
 - Compared polygon footprints with candidate equivalent areas and recomputed attribute totals.
-- No new segmentation model, monetary valuation, canonical data, demo, tag, or release change.
+- No new segmentation model, monetary valuation, canonical data, demo, tag, or release change. P78 PR #347 is open.

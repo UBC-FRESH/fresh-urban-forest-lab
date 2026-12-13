@@ -1,6 +1,6 @@
 # P78 segmentation sensitivity and valuation-input audit
 
-Status: implementation complete; PR pending approval.
+Status: implementation complete; PR #347 open for approval.
 
 ## Segmentation variants
 
