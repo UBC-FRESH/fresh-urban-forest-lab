@@ -1819,3 +1819,11 @@ Newest entries last. Each milestone gets a dated entry that matches the roadmap 
 - Packet labels remain blank; no model training.
 - No canonical data, demo, tag, or release change; v0.8.0 remains latest.
 - Dashboard: **GREEN**.
+
+### P75 tree species/genus PoC implementation plan
+
+- Added a scoped implementation plan for the Diamond Head / BC Hydro species work.
+- Defined class hierarchy, minimum label support, data contracts, spatial/city holdouts,
+  candidate audit, acceptance gates, milestones, RACI, risks, and non-claims.
+- Added a one-page partner workplan and data request.
+- No model training, canonical data, demo, tag, or release change.

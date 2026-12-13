@@ -92,6 +92,9 @@ Keep private material out of this directory.
   `reports/p73-label-manifest.json`: 400-candidate detector labeling packet.
 - `reports/p74-labeler.md` and `reports/p74-benchmark-split.json`: local labeling UI and
   image-grouped benchmark split.
+- `reports/p75-workplan.md`: partner-facing species/genus PoC workplan.
+- `reference/species-poc-data-request.md`: inventory, imagery, LiDAR, and candidate-audit
+  data request.
 - `releases/v0.2.0.md`: superseded draft; never tagged.
 - `reference/data-sources.md`: public UBC, Vancouver, and Metro Vancouver sources, with
   coverage, licences, and traps.
