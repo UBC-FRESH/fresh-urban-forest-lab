@@ -1,0 +1,552 @@
+{
+  "schema_version": "fresh-urban-forest.environmental-sensitivity-audit.v1",
+  "phase": "P79",
+  "archive": {
+    "filename": "BC_Hydro_Environmental_Sensitivity_V1_DRAFT.zip",
+    "sha256": "d1300bae480a34f14097544b4714bb860c030ebdbfb3b68187219ef15e48b077",
+    "file_count": 121,
+    "uncompressed_bytes": 4765108107,
+    "compressed_bytes": 2646520947,
+    "gpkg_bytes": 2520231936
+  },
+  "readme_status": {
+    "draft_for_technical_review": true,
+    "cleared_for_operational_use_or_redistribution": false,
+    "overlaps_intentional": true,
+    "absence_implies_no_sensitivity": false,
+    "legal_clearance_assigned": false,
+    "sensitivity_score_assigned": false,
+    "provisional_parks_layer_listed_but_not_present_in_gpkg": true
+  },
+  "layers": {
+    "environmental_polygon": {
+      "features": 747337,
+      "geometry_type": "MultiPolygon",
+      "crs": "EPSG:3005",
+      "total_bounds": [
+        174088.23,
+        365841.696,
+        1900058.31,
+        2671395.727
+      ],
+      "fields": [
+        "record_key",
+        "category",
+        "source_file",
+        "archive_layer",
+        "archive_row",
+        "source_layer",
+        "source_id",
+        "source_title",
+        "source_url",
+        "jurisdiction",
+        "designation",
+        "review_status",
+        "FEATURE_ID",
+        "CATEGORY_LABEL",
+        "LEGAL_STAT",
+        "CONFIDENCE",
+        "RELEASE_STATUS",
+        "AREA_HA"
+      ]
+    },
+    "environmental_line": {
+      "features": 5,
+      "geometry_type": "MultiLineString",
+      "crs": "EPSG:3005",
+      "total_bounds": [
+        1239668.85,
+        479591.243,
+        1239698.327,
+        479661.436
+      ],
+      "fields": [
+        "record_key",
+        "category",
+        "source_file",
+        "archive_layer",
+        "archive_row",
+        "source_layer",
+        "source_id",
+        "source_title",
+        "source_url",
+        "jurisdiction",
+        "designation",
+        "review_status",
+        "FEATURE_ID",
+        "CATEGORY_LABEL",
+        "LEGAL_STAT",
+        "CONFIDENCE",
+        "RELEASE_STATUS",
+        "AREA_HA"
+      ]
+    },
+    "environmental_point": {
+      "features": 1365,
+      "geometry_type": "MultiPoint",
+      "crs": "EPSG:3005",
+      "total_bounds": [
+        1144255.429,
+        384542.562,
+        1279157.273,
+        484123.349
+      ],
+      "fields": [
+        "record_key",
+        "category",
+        "source_file",
+        "archive_layer",
+        "archive_row",
+        "source_layer",
+        "source_id",
+        "source_title",
+        "source_url",
+        "jurisdiction",
+        "designation",
+        "review_status",
+        "FEATURE_ID",
+        "CATEGORY_LABEL",
+        "LEGAL_STAT",
+        "CONFIDENCE",
+        "RELEASE_STATUS",
+        "AREA_HA"
+      ]
+    }
+  },
+  "attributes": {
+    "environmental_polygon": {
+      "unique_feature_ids": 747337,
+      "duplicate_feature_ids": 0,
+      "category_counts": {
+        "ecologically_significant": 687250,
+        "protected_area": 27637,
+        "environmental_development_constraints": 20407,
+        "public_greenspace": 12039,
+        "significant_trees": 4
+      },
+      "review_status_counts": {
+        "provisional": 715636,
+        "overlap_or_designation_review": 31701
+      },
+      "legal_status_counts": {
+        "Not assessed": 747337
+      },
+      "confidence_counts": {
+        "Not rated": 747337
+      },
+      "release_status_counts": {
+        "Draft - review required": 747337
+      },
+      "jurisdiction_top": {
+        "British Columbia": 375746,
+        "<blank>": 299270,
+        "Metro Vancouver": 25637,
+        "Federal": 9200,
+        "District of North Vancouver": 7428,
+        "Mission": 5490,
+        "City of Kelowna": 5251,
+        "Capital Regional District": 3725,
+        "Burnaby": 3278,
+        "Surrey": 2063,
+        "Abbotsford": 1997,
+        "District of Squamish": 1963,
+        "Regional District of Okanagan-Similkameen": 1678,
+        "Coquitlam": 1508,
+        "Islands Trust": 1046,
+        "Maple Ridge": 847,
+        "City of Nanaimo": 374,
+        "Port Moody": 369,
+        "Langley City": 288,
+        "City of Revelstoke": 62
+      },
+      "source_title_top": {
+        "Freshwater Atlas wetlands": 375318,
+        "screening_polygons": 299270,
+        "metro_sei": 25637,
+        "Streamside Protection DPA": 7422,
+        "critical_habitat_bc": 6040,
+        "DP Area E2 - Riparian Protection": 5410,
+        "Sensitive Ecosystems - SEI 2009": 4256,
+        "Sensitive ecosystems": 3725,
+        "Streamside Protection and Enchancement Development Permit Area": 3278,
+        "protected_conserved_areas_bc": 3160,
+        "Environmentally Sensitive": 1678,
+        "Environmentally_Sensitive_Areas": 1610,
+        "Lakes and Wetlands": 1464,
+        "Parks": 1302,
+        "maple_ridge_constraints": 847,
+        "coquitlam_spea": 732,
+        "2040 OCP Development Permit Area Natural Environment": 700,
+        "surrey_natural_areas": 673,
+        "Galiano sensitive ecosystems": 454,
+        "coquitlam_raa": 448
+      },
+      "area_ha_by_category_overlap_allowed": {
+        "ecologically_significant": 142906495.05,
+        "environmental_development_constraints": 111619.609,
+        "protected_area": 40347405.322,
+        "public_greenspace": 172827.724,
+        "significant_trees": 4361.488
+      }
+    },
+    "environmental_line": {
+      "unique_feature_ids": 5,
+      "duplicate_feature_ids": 0,
+      "category_counts": {
+        "environmental_development_constraints": 5
+      },
+      "review_status_counts": {
+        "provisional": 5
+      },
+      "legal_status_counts": {
+        "Not assessed": 5
+      },
+      "confidence_counts": {
+        "Not rated": 5
+      },
+      "release_status_counts": {
+        "Draft - review required": 5
+      },
+      "jurisdiction_top": {
+        "Coquitlam": 5
+      },
+      "source_title_top": {
+        "coquitlam_spea": 5
+      }
+    },
+    "environmental_point": {
+      "unique_feature_ids": 1365,
+      "duplicate_feature_ids": 0,
+      "category_counts": {
+        "ecologically_significant": 686,
+        "significant_trees": 605,
+        "public_greenspace": 74
+      },
+      "review_status_counts": {
+        "provisional": 1365
+      },
+      "legal_status_counts": {
+        "Not assessed": 1365
+      },
+      "confidence_counts": {
+        "Not rated": 1365
+      },
+      "release_status_counts": {
+        "Draft - review required": 1365
+      },
+      "jurisdiction_top": {
+        "Surrey": 421,
+        "City of Maple Ridge": 398,
+        "Abbotsford": 288,
+        "District of Saanich": 138,
+        "Coquitlam": 74,
+        "City of Nanaimo": 46
+      },
+      "source_title_top": {
+        "surrey_important_trees": 421,
+        "Wetland": 398,
+        "Wetland_points_Dec31_2015 ": 229,
+        "Significant Tree": 138,
+        "Park": 74,
+        "Wetland_Edited_16April2015": 59,
+        "Heritage Tree Location": 46
+      }
+    }
+  },
+  "source_register": {
+    "source_count": 97,
+    "licence_status_counts": {
+      "Not verified for redistribution": 97
+    },
+    "review_status_counts": {
+      "provisional": 92,
+      "overlap_or_designation_review": 5
+    },
+    "jurisdiction_counts": {
+      "": 8,
+      "Surrey": 5,
+      "Abbotsford": 7,
+      "Coquitlam": 7,
+      "Mission": 4,
+      "Port Moody": 2,
+      "British Columbia": 2,
+      "Federal": 2,
+      "Langley City": 1,
+      "Metro Vancouver": 1,
+      "White Rock": 1,
+      "City of Nanaimo": 5,
+      "Regional District of Okanagan-Similkameen": 1,
+      "City of Kelowna": 3,
+      "City of White Rock": 1,
+      "District of Squamish": 4,
+      "Village of Pemberton": 2,
+      "City of Grand Forks": 2,
+      "Capital Regional District": 1,
+      "Delta": 4,
+      "Maple Ridge": 1,
+      "Burnaby": 1,
+      "City of Abbotsford": 2,
+      "City of Kamloops": 1,
+      "District of Elkford": 1,
+      "City of Revelstoke": 1,
+      "Town of Gibsons": 1,
+      "Islands Trust": 22,
+      "District of North Vancouver": 2,
+      "District of Saanich": 1,
+      "City of Maple Ridge": 1
+    }
+  },
+  "source_decisions": {
+    "candidate": 85,
+    "compare": 7,
+    "hold": 3,
+    "exclude_provisional": 3
+  },
+  "city_clip_audit": {
+    "vancouver_2022": {
+      "boundary_bounds_3005": [
+        1202076.16,
+        468962.56,
+        1217072.68,
+        479799.77
+      ],
+      "environmental_polygon": {
+        "intersecting_features": 641,
+        "clipped_features": 357,
+        "categories": {
+          "public_greenspace": 254,
+          "ecologically_significant": 94,
+          "environmental_development_constraints": 5,
+          "protected_area": 4
+        },
+        "sources": {
+          "screening_polygons": 255,
+          "metro_sei": 87,
+          "critical_habitat_bc": 7,
+          "protected_conserved_areas_bc": 4,
+          "Streamside Protection and Enchancement Development Permit Area": 4
+        },
+        "jurisdictions": {
+          "<blank>": 255,
+          "Metro Vancouver": 87,
+          "Federal": 11,
+          "Burnaby": 4
+        },
+        "clipped_area_ha_by_category": {
+          "ecologically_significant": 1137.629,
+          "environmental_development_constraints": 148.802,
+          "protected_area": 38.131,
+          "public_greenspace": 748.1
+        },
+        "clipped_area_ha_total_overlap_allowed": 2072.662
+      },
+      "environmental_line": {
+        "intersecting_features": 0
+      },
+      "environmental_point": {
+        "intersecting_features": 0
+      }
+    },
+    "surrey_2025": {
+      "boundary_bounds_3005": [
+        1222837.65,
+        447664.78,
+        1243131.17,
+        472381.41
+      ],
+      "environmental_polygon": {
+        "intersecting_features": 5029,
+        "clipped_features": 4497,
+        "categories": {
+          "public_greenspace": 2597,
+          "ecologically_significant": 1375,
+          "environmental_development_constraints": 317,
+          "protected_area": 208
+        },
+        "sources": {
+          "metro_sei": 1306,
+          "screening_polygons": 855,
+          "Parks": 809,
+          "surrey_natural_areas": 673,
+          "surrey_environment_dpa": 316,
+          "surrey_unimproved_parkland": 265,
+          "protected_conserved_areas_bc": 197,
+          "critical_habitat_bc": 65,
+          "NGO conservation lands fee simple": 6,
+          "Freshwater Atlas wetlands": 2,
+          "langley_city_esa": 1,
+          "white_rock_esa": 1,
+          "delta_fraser_escarpment": 1
+        },
+        "jurisdictions": {
+          "Surrey": 2063,
+          "Metro Vancouver": 1306,
+          "<blank>": 855,
+          "Federal": 262,
+          "British Columbia": 8,
+          "Langley City": 1,
+          "White Rock": 1,
+          "Delta": 1
+        },
+        "clipped_area_ha_by_category": {
+          "ecologically_significant": 20745.731,
+          "environmental_development_constraints": 962.323,
+          "protected_area": 10571.998,
+          "public_greenspace": 8762.459
+        },
+        "clipped_area_ha_total_overlap_allowed": 41042.511
+      },
+      "environmental_line": {
+        "intersecting_features": 0
+      },
+      "environmental_point": {
+        "intersecting_features": 421,
+        "clipped_features": 421,
+        "categories": {
+          "significant_trees": 421
+        },
+        "sources": {
+          "surrey_important_trees": 421
+        },
+        "jurisdictions": {
+          "Surrey": 421
+        }
+      }
+    },
+    "burnaby_2022": {
+      "boundary_bounds_3005": [
+        1216660.99,
+        467355.06,
+        1226442.21,
+        480667.99
+      ],
+      "environmental_polygon": {
+        "intersecting_features": 4300,
+        "clipped_features": 4138,
+        "categories": {
+          "environmental_development_constraints": 3283,
+          "ecologically_significant": 461,
+          "public_greenspace": 393,
+          "protected_area": 1
+        },
+        "sources": {
+          "Streamside Protection and Enchancement Development Permit Area": 3278,
+          "metro_sei": 449,
+          "screening_polygons": 393,
+          "critical_habitat_bc": 8,
+          "Freshwater Atlas wetlands": 4,
+          "coquitlam_spea": 3,
+          "coquitlam_raa": 2,
+          "protected_conserved_areas_bc": 1
+        },
+        "jurisdictions": {
+          "Burnaby": 3278,
+          "Metro Vancouver": 449,
+          "<blank>": 393,
+          "Federal": 9,
+          "Coquitlam": 5,
+          "British Columbia": 4
+        },
+        "clipped_area_ha_by_category": {
+          "ecologically_significant": 5115.5,
+          "environmental_development_constraints": 4246.98,
+          "protected_area": 29.2,
+          "public_greenspace": 2257.293
+        },
+        "clipped_area_ha_total_overlap_allowed": 11648.973
+      },
+      "environmental_line": {
+        "intersecting_features": 0
+      },
+      "environmental_point": {
+        "intersecting_features": 2,
+        "clipped_features": 0,
+        "categories": {},
+        "sources": {},
+        "jurisdictions": {}
+      }
+    },
+    "coquitlam_2025": {
+      "boundary_bounds_3005": [
+        1226214.2,
+        472082.12,
+        1245603.67,
+        487507.91
+      ],
+      "environmental_polygon": {
+        "intersecting_features": 4550,
+        "clipped_features": 3029,
+        "categories": {
+          "ecologically_significant": 1493,
+          "environmental_development_constraints": 1172,
+          "public_greenspace": 285,
+          "protected_area": 79
+        },
+        "sources": {
+          "metro_sei": 1099,
+          "coquitlam_spea": 720,
+          "coquitlam_raa": 448,
+          "coquitlam_ravines": 313,
+          "screening_polygons": 282,
+          "critical_habitat_bc": 53,
+          "protected_conserved_areas_bc": 40,
+          "NGO conservation lands fee simple": 21,
+          "Environmentally Sensitive Areas": 16,
+          "Freshwater Atlas wetlands": 12,
+          "Parks and Greenspace": 10,
+          "Non Municipal Parkland": 8,
+          "coquitlam_environment_dpa": 4,
+          "coquitlam_watershed": 3
+        },
+        "jurisdictions": {
+          "Coquitlam": 1496,
+          "Metro Vancouver": 1099,
+          "<blank>": 282,
+          "Federal": 93,
+          "British Columbia": 33,
+          "Port Moody": 26
+        },
+        "clipped_area_ha_by_category": {
+          "ecologically_significant": 14941.26,
+          "environmental_development_constraints": 4837.88,
+          "protected_area": 8813.823,
+          "public_greenspace": 5247.12
+        },
+        "clipped_area_ha_total_overlap_allowed": 33840.084
+      },
+      "environmental_line": {
+        "intersecting_features": 5,
+        "clipped_features": 5,
+        "categories": {
+          "environmental_development_constraints": 5
+        },
+        "sources": {
+          "coquitlam_spea": 5
+        },
+        "jurisdictions": {
+          "Coquitlam": 5
+        }
+      },
+      "environmental_point": {
+        "intersecting_features": 78,
+        "clipped_features": 74,
+        "categories": {
+          "public_greenspace": 74
+        },
+        "sources": {
+          "Park": 74
+        },
+        "jurisdictions": {
+          "Coquitlam": 74
+        }
+      }
+    }
+  },
+  "integration_gate": {
+    "public_redistribution_allowed": false,
+    "private_technical_staging_allowed": true,
+    "licence_verification_required": true,
+    "sensitive_species_review_required": true,
+    "legal_designation_review_required": true
+  }
+}
