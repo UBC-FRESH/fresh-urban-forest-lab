@@ -1,6 +1,6 @@
 # P79 environmental sensitivity package audit
 
-Status: package inspected; integration plan in progress.
+Status: package inspected; integration plan complete in PR #349.
 
 ## Source package
 

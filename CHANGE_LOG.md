@@ -1894,4 +1894,4 @@ Newest entries last. Each milestone gets a dated entry that matches the roadmap 
   release status draft.
 - Added city clipping findings, a proposed staging data contract, and a private-first
   integration plan.
-- No public API/UI, canonical data, tag, or release change.
+- No public API/UI, canonical data, tag, or release change. P79 PR #349 is open.

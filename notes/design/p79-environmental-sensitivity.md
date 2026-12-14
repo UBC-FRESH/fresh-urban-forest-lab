@@ -2,7 +2,7 @@
 
 Parent issue: #348
 Branch: `feature/p79-environmental-sensitivity-plan`
-Status: active
+Status: pr-open
 
 ## Decision
 
