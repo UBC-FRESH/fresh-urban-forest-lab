@@ -1885,3 +1885,21 @@ Newest entries last. Each milestone gets a dated entry that matches the roadmap 
 - Candidate equivalent-radius area remains the safer current input.
 - No monetary valuation engine, canonical data, demo, tag, or release change.
 - Dashboard: **GREEN**.
+
+### P79 environmental sensitivity integration plan start
+
+- Audited Andrew's 2.65 GB draft package: 747,337 polygons, 5 lines, and 1,365 points in
+  EPSG:3005.
+- Found all 97 source licences unverified, legal status unassessed, confidence unrated, and
+  release status draft.
+- Added city clipping findings, a proposed staging data contract, and a private-first
+  integration plan.
+- No public API/UI, canonical data, tag, or release change. P79 PR #349 is open.
+
+### P79 candidate-context fit test
+
+- Intersected current off-inventory candidate points with city-clipped sensitivity polygons.
+- Found 43,233 Vancouver, 63,947 Surrey, 244,943 Burnaby, and 29,643 Coquitlam candidates in
+  at least one category; descriptive review signals only.
+- Product-role decision: partner planning/context overlay, not a core model input or hard
+  exclusion mask.

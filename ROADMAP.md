@@ -75,6 +75,7 @@ This roadmap is the plan of record and the issue tracker map for FRESH Urban For
 | P76 Existing-data species foundation and genus benchmark | #342 | `feature/p76-species-benchmark` | complete |
 | P77 Existing-data LiDAR/imagery genus benchmark | #344 | `feature/p77-remote-sensing-genus` | complete |
 | P78 Segmentation sensitivity and valuation-input audit | #346 | `feature/p78-segmentation-sensitivity` | complete |
+| P79 Environmental sensitivity layer integration plan | #348 | `feature/p79-environmental-sensitivity-plan` | pr-open |
 
 ## Lifecycle Map
 
@@ -1905,6 +1906,21 @@ Plan: `notes/design/p78-segmentation-sensitivity.md`.
 - [x] P78.1 Variant and candidate-product audit
 - [x] P78.2 Polygon/area and attribute sensitivity report
 - [x] P78.3 Docs/tests/PR and approval gate
+
+## Phase 79: Environmental sensitivity layer integration plan
+
+Parent issue: #348
+Branch: `feature/p79-environmental-sensitivity-plan`
+Status: pr-open
+
+Goal: plan a private, provenance-preserving integration of Andrew's draft environmental
+sensitivity package.
+
+Plan: `notes/design/p79-environmental-sensitivity.md`.
+
+- [x] P79.1 Package audit and source/licence findings
+- [x] P79.2 Integration design, data contract, and work breakdown
+- [x] P79.3 Roadmap/docs/PR and approval gate
 
 ## Detailed Next Steps Notes
 
