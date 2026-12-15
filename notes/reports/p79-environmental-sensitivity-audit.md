@@ -102,3 +102,36 @@ operational use are **not** approved until:
 5. the missing provisional-parks package is resolved or explicitly excluded.
 
 Machine-readable audit: `notes/reports/p79-environmental-sensitivity-audit.json`.
+
+
+## Candidate-context fit test
+
+A first descriptive point intersection was run against the existing off-inventory candidate
+layers. These are not identity matches and the sensitivity features/categories overlap.
+
+| City | Candidates | Unique candidates in any category | Fraction |
+| --- | ---: | ---: | ---: |
+| Vancouver | 335,471 | 43,233 | 12.9% |
+| Surrey | 209,353 | 63,947 | 30.5% |
+| Burnaby | 355,845 | 244,943 | 68.8% |
+| Coquitlam | 106,692 | 29,643 | 27.8% |
+
+Burnaby has the largest apparent overlap, including 203,288 candidates in environmental
+development-constraint polygons and 194,330 in ecologically significant polygons. This is a
+review signal, not a conclusion: the candidate layer is itself screening-only, polygons
+overlap, and the sensitivity package is draft/unverified.
+
+Machine-readable result: `notes/reports/p79-candidate-context-audit.json`.
+
+## Product-role recommendation
+
+The package is **not** a useful training input for tree detection, species classification,
+segmentation, or valuation. Its natural role is a partner-specific planning/context overlay:
+
+- flag candidate trees and work areas for review;
+- identify protected/significant-tree context;
+- support BC Hydro siting/routing review;
+- optionally add a soft review constraint to planting scenarios after source/legal review.
+
+It should not become a core FRESH model input or a hard exclusion mask. Public integration
+remains blocked by licence, legal-status, confidence, and sensitive-record review.

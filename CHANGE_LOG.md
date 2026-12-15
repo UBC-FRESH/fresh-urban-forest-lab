@@ -1895,3 +1895,11 @@ Newest entries last. Each milestone gets a dated entry that matches the roadmap 
 - Added city clipping findings, a proposed staging data contract, and a private-first
   integration plan.
 - No public API/UI, canonical data, tag, or release change. P79 PR #349 is open.
+
+### P79 candidate-context fit test
+
+- Intersected current off-inventory candidate points with city-clipped sensitivity polygons.
+- Found 43,233 Vancouver, 63,947 Surrey, 244,943 Burnaby, and 29,643 Coquitlam candidates in
+  at least one category; descriptive review signals only.
+- Product-role decision: partner planning/context overlay, not a core model input or hard
+  exclusion mask.

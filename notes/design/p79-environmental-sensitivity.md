@@ -13,6 +13,13 @@ review.
 
 No public API, UI, canonical data, tag, or release change is allowed in this phase.
 
+## Product-role decision
+
+This is a **partner planning/context layer**, not a core FRESH model input. It does not
+improve tree detection, species classification, segmentation, or valuation. Its initial role
+is private review and soft flags for BC Hydro siting/routing and, later, optionally planting
+scenario review. It is not a hard exclusion mask.
+
 ## Goals
 
 1. Preserve source provenance and draft/review status.
@@ -50,6 +57,11 @@ No public API, UI, canonical data, tag, or release change is allowed in this pha
 - Deliverable: private city tile/GeoJSON derivatives and coverage summary.
 
 ### P79.4 Candidate context intersections
+
+The first fit test found 43,233 Vancouver, 63,947 Surrey, 244,943 Burnaby, and 29,643
+Coquitlam candidates in at least one clipped category. These are descriptive review signals,
+not identity or area claims. The candidate layer and sensitivity polygons both overlap and
+remain screening/draft products.
 
 - Intersect off-inventory candidate points or equivalent-radius areas with each category.
 - Do not use P78 crown polygons for area totals.

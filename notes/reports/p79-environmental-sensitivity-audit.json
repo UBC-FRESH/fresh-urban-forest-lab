@@ -548,5 +548,142 @@
     "licence_verification_required": true,
     "sensitive_species_review_required": true,
     "legal_designation_review_required": true
+  },
+  "candidate_context_audit": {
+    "vancouver_2022": {
+      "candidate_count": 335471,
+      "clipped_sensitivity_polygon_count": 357,
+      "candidate_context_by_category": {
+        "ecologically_significant": {
+          "candidate_count": 27765,
+          "high_confidence_count": 20241,
+          "candidate_fraction": 0.0828,
+          "overlapping_feature_count": 81
+        },
+        "environmental_development_constraints": {
+          "candidate_count": 6956,
+          "high_confidence_count": 4066,
+          "candidate_fraction": 0.0207,
+          "overlapping_feature_count": 3
+        },
+        "protected_area": {
+          "candidate_count": 3315,
+          "high_confidence_count": 3162,
+          "candidate_fraction": 0.0099,
+          "overlapping_feature_count": 4
+        },
+        "public_greenspace": {
+          "candidate_count": 17124,
+          "high_confidence_count": 11664,
+          "candidate_fraction": 0.051,
+          "overlapping_feature_count": 237
+        }
+      },
+      "unique_candidates_in_any_category": 43233,
+      "note": "Descriptive point intersection only; overlapping sensitivity features and categories are not unique area or identity."
+    },
+    "surrey_2025": {
+      "candidate_count": 209353,
+      "clipped_sensitivity_polygon_count": 4497,
+      "candidate_context_by_category": {
+        "ecologically_significant": {
+          "candidate_count": 58400,
+          "high_confidence_count": 51505,
+          "candidate_fraction": 0.279,
+          "overlapping_feature_count": 1184
+        },
+        "environmental_development_constraints": {
+          "candidate_count": 3928,
+          "high_confidence_count": 3640,
+          "candidate_fraction": 0.0188,
+          "overlapping_feature_count": 256
+        },
+        "protected_area": {
+          "candidate_count": 8360,
+          "high_confidence_count": 7232,
+          "candidate_fraction": 0.0399,
+          "overlapping_feature_count": 204
+        },
+        "public_greenspace": {
+          "candidate_count": 14263,
+          "high_confidence_count": 11927,
+          "candidate_fraction": 0.0681,
+          "overlapping_feature_count": 2184
+        }
+      },
+      "unique_candidates_in_any_category": 63947,
+      "note": "Descriptive point intersection only; overlapping sensitivity features and categories are not unique area or identity."
+    },
+    "burnaby_2022": {
+      "candidate_count": 355845,
+      "clipped_sensitivity_polygon_count": 4138,
+      "candidate_context_by_category": {
+        "ecologically_significant": {
+          "candidate_count": 194330,
+          "high_confidence_count": 181174,
+          "candidate_fraction": 0.5461,
+          "overlapping_feature_count": 438
+        },
+        "environmental_development_constraints": {
+          "candidate_count": 203288,
+          "high_confidence_count": 189086,
+          "candidate_fraction": 0.5713,
+          "overlapping_feature_count": 3056
+        },
+        "protected_area": {
+          "candidate_count": 2159,
+          "high_confidence_count": 1973,
+          "candidate_fraction": 0.0061,
+          "overlapping_feature_count": 1
+        },
+        "public_greenspace": {
+          "candidate_count": 156357,
+          "high_confidence_count": 145847,
+          "candidate_fraction": 0.4394,
+          "overlapping_feature_count": 374
+        }
+      },
+      "unique_candidates_in_any_category": 244943,
+      "note": "Descriptive point intersection only; overlapping sensitivity features and categories are not unique area or identity."
+    },
+    "coquitlam_2025": {
+      "candidate_count": 106692,
+      "clipped_sensitivity_polygon_count": 3029,
+      "candidate_context_by_category": {
+        "ecologically_significant": {
+          "candidate_count": 25390,
+          "high_confidence_count": 16221,
+          "candidate_fraction": 0.238,
+          "overlapping_feature_count": 1170
+        },
+        "environmental_development_constraints": {
+          "candidate_count": 12216,
+          "high_confidence_count": 8436,
+          "candidate_fraction": 0.1145,
+          "overlapping_feature_count": 781
+        },
+        "protected_area": {
+          "candidate_count": 6700,
+          "high_confidence_count": 2235,
+          "candidate_fraction": 0.0628,
+          "overlapping_feature_count": 50
+        },
+        "public_greenspace": {
+          "candidate_count": 10120,
+          "high_confidence_count": 5409,
+          "candidate_fraction": 0.0949,
+          "overlapping_feature_count": 246
+        }
+      },
+      "unique_candidates_in_any_category": 29643,
+      "note": "Descriptive point intersection only; overlapping sensitivity features and categories are not unique area or identity."
+    }
+  },
+  "product_role_recommendation": {
+    "core_model_input": false,
+    "partner_planning_overlay": true,
+    "initial_use": "private review and soft review flags",
+    "hard_constraint": false,
+    "public_integration": false
   }
 }
